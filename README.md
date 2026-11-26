@@ -55,3 +55,9 @@ https://github.com/2026CT05171/2026CT05171-telco-churn-classification
 | **kNN** | 0.7530 | 0.7699 | 0.5378 | 0.4785 | 0.5064 | 0.3435 |
 | **Naive Bayes** | 0.6861 | 0.8092 | 0.4501 | 0.8360 | 0.5851 | 0.4132 |
 | **Random Forest (Ensemble)** | 0.7815 | 0.8112 | 0.6173 | 0.4597 | 0.5270 | 0.3960 |
+
+### Graphical Comparison of All Metrics
+![Model comparison across all metrics](model_comparison.png)
+
+### Class Distribution of the Target (Churn)
+![Class distribution of churn](class_distribution.png)
