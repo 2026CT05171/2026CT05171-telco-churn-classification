@@ -44,3 +44,14 @@ https://github.com/2026CT05171/2026CT05171-telco-churn-classification
 | kNN | n_neighbors=5 |
 | Naive Bayes (Gaussian) | default settings |
 | Random Forest (Ensemble) | n_estimators=100, random_state=42 |
+
+## 7. Models Used and Results
+
+### Comparison Table
+| **ML Model Name** | **Accuracy** | **AUC** | **Precision** | **Recall** | **F1** | **MCC** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Logistic Regression** | 0.8028 | 0.8403 | 0.6610 | 0.5242 | 0.5847 | 0.4630 |
+| **Decision Tree** | 0.7943 | 0.8296 | 0.6203 | 0.5753 | 0.5969 | 0.4597 |
+| **kNN** | 0.7530 | 0.7699 | 0.5378 | 0.4785 | 0.5064 | 0.3435 |
+| **Naive Bayes** | 0.6861 | 0.8092 | 0.4501 | 0.8360 | 0.5851 | 0.4132 |
+| **Random Forest (Ensemble)** | 0.7815 | 0.8112 | 0.6173 | 0.4597 | 0.5270 | 0.3960 |
