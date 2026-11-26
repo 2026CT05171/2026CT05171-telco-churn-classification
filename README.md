@@ -17,3 +17,30 @@ A telecom company loses revenue when customers leave (churn). The goal of this p
 
 ## 3. GitHub Repository Link
 https://github.com/2026CT05171/2026CT05171-telco-churn-classification
+
+## 4. How to Run
+1. Download the dataset from the Kaggle link above and keep the file name `WA_Fn-UseC_-Telco-Customer-Churn.csv`.
+2. Open the notebook inside the `model/` folder in Google Colab or Jupyter (or on the BITS Virtual Lab).
+3. Upload the dataset CSV to the same location as the notebook.
+4. Install the libraries with `pip install -r requirements.txt`.
+5. Run all cells from top to bottom. The notebook trains the five models and prints the results table.
+6. `test_data.csv` is the 20% test split (1,405 rows) saved from the notebook.
+
+## 5. Preprocessing
+- Dropped the `customerID` column because it is only an identifier.
+- Converted `TotalCharges` from text to numbers, which exposed 11 blank values as missing.
+- Removed 22 duplicate rows.
+- Converted the target `Churn` from Yes/No to 1/0.
+- Split the data 80:20 into train (5,616 rows) and test (1,405 rows) using a stratified split with `random_state=42`, so both parts keep the same churn ratio.
+- Numeric columns: missing values filled with the median, then scaled with StandardScaler.
+- Categorical columns: missing values filled with the most frequent value, then one-hot encoded (45 features in total after encoding).
+- All preprocessing was fitted on the training data only and then applied to the test data, to avoid data leakage.
+
+## 6. Model Configurations
+| Model | Settings |
+| --- | --- |
+| Logistic Regression | max_iter=1000, random_state=42 |
+| Decision Tree | max_depth=5, random_state=42 |
+| kNN | n_neighbors=5 |
+| Naive Bayes (Gaussian) | default settings |
+| Random Forest (Ensemble) | n_estimators=100, random_state=42 |
